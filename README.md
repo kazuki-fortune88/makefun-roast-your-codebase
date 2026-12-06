@@ -28,3 +28,7 @@ the Python standard library and needs no network access.
 MIT — see [LICENSE](LICENSE).
 
 Referral: 4fxhr3y1
+
+## How the line was picked
+
+Three candidate roasts were drafted first, then put through a head-to-head comparison by judges who had not seen any of them before, scored against the judging brief the competition itself publishes. The winner was the one about the ever-growing utils folder: each fix seems to breed two more helper files, and the punchline is a filename that swears it is the final version while clearly not being one.
